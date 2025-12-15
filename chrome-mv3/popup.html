@@ -2,44 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Accident Report Generator</title>
-    <script type="module" crossorigin src="/chunks/popup-CLvFfaVu.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/popup-CwS_78Sc.css">
+    <script type="module" crossorigin src="/chunks/popup-BfN8Ig39.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/popup-DuBTzIr5.css">
   </head>
   <body>
-    <div style="min-width: 600px; padding: 12px">
-      <form id="reportForm">
-        <h2>Генерация отчета по авариям для РГРА</h2>
-        <div>
-          <label for="from" title="Дата начала отчетного периода">Начало<span class="required-star">*</span></label>
-          <input id="from" required type="date">
-        </div>
-        <div>
-          <label for="to" title="Дата окончания отчетного периода">Окончание<span class="required-star">*</span></label>
-          <input id="to" required type="date">
-        </div>
-        <div>
-          <label for="highPriorityFrom" title="Дата начала следующего отчетного периода для аварий 1 категории">
-            Начало (для аварий 1 категории)
-          </label>
-          <input disabled id="highPriorityFrom" type="date">
-        </div>
-        <div>
-          <label for="highPriorityTo" title="Дата окончания следующего отчетного периода для аварий 1 категории">
-            Окончание (для аварий 1 категории)
-          </label>
-          <input id="highPriorityTo" type="date">
-        </div>
-        <div>
-          <label for="numbers" title="Номера аварий предыдущего периода через запятую">Аварии предыдущего периода</label>
-          <input id="numbers">
-        </div>
-        <div>
-          <label></label>
-          <button id="generateBtn" type="submit">Сгенерировать</button>
-        </div>
-      </form>
-      <div id="status" style="text-align: center; padding-top: 12px"></div>
-    </div>
+    <div id="root"></div>
   </body>
 </html>
